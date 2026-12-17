@@ -55,7 +55,7 @@ The video showcases:
 - Section-wise Work Allocation
 - Print Functionality
 
-**Watch the Dashboard Demo:** [Production Dashboard Video]([PASTE_YOUR_VIDEO_LINK_HERE]([https://drive.google.com/file/d/15F2gdd_r2AXbVZEp1vwidW5lr6aoCMDL/view?usp=drive_link](https://drive.google.com/file/d/15F2gdd_r2AXbVZEp1vwidW5lr6aoCMDL/view?usp=sharing))
+**Watch the Dashboard Demo:** [Production Dashboard Video]([PASTE_YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/15F2gdd_r2AXbVZEp1vwidW5lr6aoCMDL/view?usp=sharing)
 
 ---
 
