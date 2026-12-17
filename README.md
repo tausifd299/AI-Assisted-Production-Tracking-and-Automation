@@ -1,85 +1,76 @@
-# 🏭 AI-Assisted Production Tracking & Automation System
+# 🏭 AI-Assisted Production Tracking & Automation Dashboard
 
-### Google Sheets | Google Apps Script | HTML | CSS | JavaScript | AI-Assisted Development
+### Google Sheets | Google Apps Script | Interactive Dashboard | AI-Assisted Development
 
-An interactive production tracking and monitoring system developed using Google Sheets and Google Apps Script, with a web-based dashboard for managing job cards, production activities, employee-wise work allocation, and dispatch status.
+A production tracking and monitoring solution developed as part of my professional work.
 
-The project focuses on improving production visibility, simplifying manual reporting, and organizing day-to-day production operations through automation.
+The system uses Google Sheets and Google Apps Script to organize production data and display key operational information through an interactive web-based dashboard.
 
-## 🚀 Key Features
+This repository showcases the dashboard interface, screenshots, and project presentation rather than the application source code.
 
-### 📊 Production Monitoring Dashboard
-- Total Job Cards Tracking
-- Production Pending Monitoring
-- Work in Progress Tracking
-- Ready for Dispatch Monitoring
-- Supplied Job Cards Tracking
-- Overdue Jobs and Amount Monitoring
+## 📊 Dashboard Features
+
+### Production Monitoring
+- Total Job Cards
+- Production Pending
+- Work in Progress
+- Ready for Dispatch
+- Supplied Job Cards
+- Overdue Jobs and Amount
 - Due Today and Upcoming Deliveries
-- Interactive KPI Cards and Charts
 
-### 📋 Google Sheets Automation
-- Automated production data management.
-- Job Card and PO Number Tracking.
-- Production Batch Management.
-- Employee-wise Job Card Tracking.
-- Section-wise Work Allocation.
-- Supplied Date Tracking.
-- Dynamic Data Updates.
+### Workflow Management
+- Job Card Tracking
+- Production Batch Management
+- Employee-wise Work Allocation
+- Section-wise Work Allocation
+- Dispatch Status Monitoring
+- Supplied Date Tracking
 
-### 🖥️ Interactive Web Dashboard
-- HTML-based dashboard interface.
-- Google Sheets integration.
-- Search and filtering functionality.
-- Production and Dispatch Status Monitoring.
-- Section-wise Job Card Allocation.
-- Print functionality for allocated job cards.
-- Dashboard refresh and data monitoring.
+### Dashboard Functionality
+- Interactive KPI Cards
+- Charts and Visualizations
+- Search and Filtering
+- Dynamic Data Monitoring
+- Job Card Allocation
+- Print Functionality
 
 ## 🤖 AI-Assisted Development
 
-AI tools were used throughout the development process to assist with coding, improving functionality, and troubleshooting.
+AI tools were used to assist in developing the Google Apps Script automation and interactive HTML dashboard.
 
-**AI-assisted activities included:**
-- Google Apps Script code generation and enhancement.
-- HTML, CSS, and JavaScript dashboard development.
-- Automation logic and workflow implementation.
-- Debugging and troubleshooting.
-- Improving dashboard features and functionality.
-- Code refinement based on business requirements.
-
-**My Contribution:**
-
-I worked on understanding business requirements, planning dashboard functionality, defining automation workflows, guiding AI-assisted development, testing features, identifying issues, and refining the overall solution.
-
-The project combines practical business process understanding with AI-assisted application development.
+My involvement included:
+- Understanding business requirements.
+- Planning dashboard features and workflows.
+- Using AI tools for code generation and improvements.
+- Testing dashboard functionality.
+- Identifying issues and refining features.
+- Working with Google Sheets for production data management.
 
 ## 🛠️ Tools & Technologies
 
-| Technology | Purpose |
-|---|---|
-| Google Sheets | Data Management |
-| Google Apps Script | Automation & Backend Logic |
-| HTML | Dashboard Structure |
-| CSS | Dashboard Styling |
-| JavaScript | Interactive Functionality |
-| Chart.js | Data Visualization |
-| AI Tools | Coding Assistance & Debugging |
+- Google Sheets
+- Google Apps Script
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+- AI-Assisted Coding
+
+## 📸 Project Screenshots
+
+Dashboard screenshots and presentation materials are included in this repository to demonstrate the interface, features, and overall project workflow.
 
 ## 🎯 Project Objective
 
-To create a centralized production monitoring solution that helps organize job card information, monitor production progress, manage work allocation, track dispatch activities, and reduce manual reporting efforts.
+To simplify production monitoring, improve job card visibility, organize work allocation, track dispatch activities, and reduce manual reporting efforts through automation.
 
 ## 🔒 Data Confidentiality
 
-This project demonstrates the type of production tracking and automation solution developed as part of my professional work.
+This project represents the type of dashboard and automation work developed as part of my current professional role.
 
-All displayed company information, customer details, job card records, and production figures are sample or simulated data used for portfolio demonstration. No confidential company information is intended to be shared.
+All displayed figures, customer information, job card details, and production values are simulated or modified for portfolio demonstration and confidentiality. They do not represent actual company records.
 
 ---
 
-### 👨‍💻 Project Category
-
-Production Analytics | Google Sheets Automation | MIS Reporting | Dashboard Development | AI-Assisted Development
-
-**Developed as part of my professional Data Analytics experience.**
+**Project Category:** Production Analytics | Workflow Automation | MIS Reporting | AI-Assisted Development
